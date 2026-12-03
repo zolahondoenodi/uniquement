@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* CONNEXION */
+body {
+    background: white;
+    color: black;
+}
+header {
+    background: linear-gradient(#0a023f, #15035c, #190253);
+    color: white;
+}
+.dimenssion1 {
+    display: flex;
+    margin-left: 10%;
+}
+
+.voir {
+    margin-top: 10px;
+}
+.voir p {
+    font-weight: bold;
+    font-size: 8px;
+}
+.dimenssion2 {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.dimenssion2 h5 {
+    font-size: 12px;
+}
+
+.dimenssion2 p {
+    font-size: 10px;
+}
+
+main {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 10%;
+}
+
+.header {
+    margin-left: 10%;
+    margin-right: 10%;
+    background: transparent;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    padding: 26px 28px;
+    border-radius: 16px;
+}
+.header h2 {
+    color:#0a023f;
+    font-size: 25px;
+    font-weight: bold;
+}
+.header p {
+    margin-bottom: 30px;
+    font-size: 8px;
+}
+
+.header1 {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    margin-left: 5%;
+    margin-right: 5%;
+    padding: 30px 34px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    display: flex;
+    gap: 15px;
+    border: 1px solid #555;
+    border-radius:8px;
+    padding: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
+
+.form-group label {
+    white-space: nowrap;
+}
+
+.form-group input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 10px;
+    background: transparent;
+    min-width: 0;
+}
+
+.header button {
+    width: 70%;
+    padding: 5px;
+    border-radius: 6px;
+    border: none;
+    background: white;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.header1 button:hover {
+    background: linear-gradient(#0a023f, #15035c, #190253);
+    color: white;
+}
+
+.header a {
+    font-size: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+.header a:hover {
+    color: red;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* CREATION */
+
+/* MAIN */
+.main {
+    margin-right: 10%;
+    background: transparent;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    padding: 26px 28px;
+    border-radius: 16px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+}
+
+.main1 {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    margin-right: 5%;
+    padding: 30px 34px;
+    border-radius: 16px;
+    margin-bottom: 5px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+}
+.main h2 {
+    font-size: 20px;
+}
+.main P {
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.forme {
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.forme label {
+    margin-right: 100%;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+b {
+    color: red;
+}
+
+.guerre {
+    display: flex;
+    gap: 15px;
+    border: 1px solid #555;
+    border-radius:8px;
+    padding: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+.guerre input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+    min-width: 0;
+
+}
+
+i {
+    color:#0a023f;
+}
+
+.main a {
+    font-size: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+.main a:hover {
+    color: red;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.main1 button {
+    width: 70%;
+    padding: 5px;
+    border-radius: 6px;
+    border: none;
+    background: white;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.main1 button:hover {
+    background: linear-gradient(#0a023f, #15035c, #190253);
+    color: white;
+}

@@ -1,0 +1,320 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: white;
+    color: black;
+    margin: 0;
+    padding: 0;
+    height: auto;
+}
+ /* HEADER */
+.header {
+    display: flex;
+    gap: 15px;
+    background: linear-gradient(#0a023f, #15035c, #190253);
+    padding: 10px 12px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: 17px;
+    
+}
+.header a {
+    margin-right: 10px;
+    margin-left: 10px;
+    font-size: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.header a:hover {
+    border-radius: 6px;
+    background: transparent;
+    padding: 4px 6px;
+    border: solid rgb(153, 206, 6);
+    color: rgb(153, 206, 6);
+    font-weight: bold;
+}
+.vert h3{
+    font-size: 10px;
+}
+
+.avion {
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.header1 {
+    display: flex;
+}
+.voir {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.voir p {
+    font-size: 8px;
+}
+.header1 img {
+    margin-left: 10px;
+}
+
+/* MAIN */
+main {
+    background: linear-gradient(#0a023f, #15035c, #190253);
+    color: white;
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+.concerver {
+    padding: 20px 22px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    
+}
+.concerver h1 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    margin-top: 5%;
+}
+.concerver p{
+    font-size: 10px;
+}
+.main {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.main1 {
+    margin-top: 25px;
+}
+
+/* BUTTON EN SAVOIR PLUS */
+.btn {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 25px;
+
+}
+.btn button {
+    width: 50%;
+    padding: 8px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    font-size: 10px;
+    font-weight: bold;
+    color: white;
+    background:transparent ;
+    cursor: pointer;
+    margin-bottom: 3%;
+}
+.btn button:hover {
+    color: white;
+    background:rgb(153, 206, 6) ;
+    border: none;
+}
+
+.couleur {
+    margin-top: 20px;
+    background: linear-gradient(#0a023f, #15035c, #190253);
+    color:#0a023f;
+}
+
+/* SOUS-MENU */
+.view {
+    display: none;
+    background: white;
+    color: black;
+    padding: 6px 8px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    border-radius: 12px;
+}
+.enodi {
+    display: flex;
+    justify-content: space-between;
+}
+.user {
+    background: transparent;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.view button {
+    width: 50px;
+    padding: 5px;
+    border-radius: 6px;
+    background: whitesmoke;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    font-weight: bold;
+    cursor: pointer;
+}
+.view button:hover {
+    background: red;
+}
+.user h3 {
+    font-weight: bold;
+    padding: 14px 16px;
+    background: transparent;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    font-size: 12px;
+    color: black;
+}
+.user1 {
+    display: none;
+    padding:6px 8px;
+}
+.user1 h4{
+    font-size: 12px;
+    margin-bottom: 5px;
+    padding: 4px 8px;
+    color: #597e03;
+}
+.user1 P{
+    font-size: 10px;
+    margin-bottom: 6px;
+}
+
+.naza p {
+    font-size: 8px;
+}
+.flammer {
+    display: flex;
+    gap: 20px;
+    
+}
+.flammer  img {
+    width: 17%;
+    height: 50px;
+    border-radius: 2px;
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+
+.flamme  img {
+    width: 100%;
+    height: 200px;
+    border-radius: 2px;
+    margin-top: 10px;
+    
+}
+
+.naza h4 {
+    font-size: 10px;
+}
+.parole {
+    margin-top: 5px;
+}
+
+.parole h5 {
+    font-size: 12px;
+}
+.parole p {
+    padding: 4px 6px;
+}
+
+/*MESSAGE */
+.ordi {
+    justify-content: center;
+    text-align: center;
+    border-radius: 8px;
+    align-items: center;
+    width: 100%;
+    background:linear-gradient(#0a023f, #15035c, #190253);
+    color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.ordi p {
+    padding: 12px 14px;
+}
+
+.groupement {
+    display: flex;
+    gap: 5px;
+    border: 1px solid #555;
+    border-radius:4px;
+    padding: 4px;
+    font-size: 10px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    margin-left: 5%;
+    margin-right: 5%
+}
+
+.groupement input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 10px;
+    background: transparent;
+    min-width: 0;
+    color: white;
+    font-weight: bold;
+}
+
+.btn-voir {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.btn-voir button {
+    width: 100%;
+}
+footer {
+    height: auto;
+    min-height: 0;
+    margin-bottom: 0;
+    padding-bottom: 0;
+
+}
+.footer p{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.footer1 {
+    display: flex;
+    gap: 5%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.logo {
+    border: none;
+    padding: 7px 9px;
+    width: 50px;
+    background:transparant;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+}
+.logo i{
+    font-size: 12px;
+}
+
+.logo p {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 8px;
+}
+.fin {
+    margin-top: 35px;
+    background: linear-gradient(#0a023f, #15035c, #190253);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    width: 100%;
+    padding: 20px;
+}
+.fin p {
+    font-size: 10px;
+}
